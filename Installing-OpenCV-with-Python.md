@@ -14,4 +14,9 @@
 
 8. Install pynetworktables `python.exe -m pip install pynetworktables`
 
-9. In a file explorer, 
+9. In a file explorer, change your directory to: `C:\opencv\build\python\2.7\x86`
+
+10. Copy the cv2.pyd file and paste it in `C:\Python27\Lib\site-packages`
+
+11. Check to see if the installation is valid by opening a python command line and importing cv2: `import cv2`. If no errors were thrown, OpenCV with Python has successfully been installed.
+
