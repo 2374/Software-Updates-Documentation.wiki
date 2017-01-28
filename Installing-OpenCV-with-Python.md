@@ -8,7 +8,7 @@
 
 5. Open a command prompt
 
-6. Change the directory to the Python 2 folder `cd C:\Python2.7`
+6. Change the directory to the Python 2 folder `cd C:\Python27`
 
 7. Install numpy `python.exe -m pip install numpy`
 
